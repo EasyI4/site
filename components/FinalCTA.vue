@@ -1,6 +1,6 @@
 <script setup lang="ts">
 const whatsapp =
-  'https://wa.me/554791001461?text=Quero%20diagnosticar%20minha%20opera%C3%A7%C3%A3o%20com%20a%20EasyIA'
+  'https://wa.me/554788353116?text=Quero%20diagnosticar%20minha%20opera%C3%A7%C3%A3o%20com%20a%20EasyIA'
 </script>
 
 <template>

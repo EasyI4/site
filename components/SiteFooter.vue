@@ -2,7 +2,7 @@
 const year = new Date().getFullYear()
 
 const whatsapp =
-  'https://wa.me/554791001461?text=Quero%20integrar%20IA%20aos%20meus%20sistemas'
+  'https://wa.me/554788353116?text=Quero%20integrar%20IA%20aos%20meus%20sistemas'
 
 const columns = [
   {
@@ -44,7 +44,7 @@ const socials = [
   },
   {
     label: 'WhatsApp',
-    href: 'https://wa.me/554791001461',
+    href: 'https://wa.me/554788353116',
     icon: 'M12 2a10 10 0 00-8.6 15l-1.3 4.7 4.8-1.3A10 10 0 1012 2zm5.5 14.2c-.2.6-1.2 1.2-1.7 1.2-.4 0-1 .1-3.2-.9-2.7-1.2-4.4-4-4.5-4.2-.1-.2-1.1-1.4-1.1-2.7s.7-1.9.9-2.1c.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .6l-.4.5c-.2.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.2.1.4.1.6-.1l.7-.8c.2-.2.4-.2.6-.1l1.9.9c.3.1.4.2.5.3.1.3.1.7-.1 1.3z'
   }
 ]
