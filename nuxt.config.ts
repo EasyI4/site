@@ -21,7 +21,7 @@ export default defineNuxtConfig({
         {
           name: 'description',
           content:
-            'A EASYIA desenvolve Sistemas Agênticos Sob Medida para operações que precisam escalar: automação de processos, integração de dados, dashboards e sustentação contínua.'
+            'A EasyIA, de Blumenau (SC), desenvolve sistemas com inteligência artificial, agentes de IA, automações e integrações para empresas que precisam escalar.'
         },
         { name: 'author', content: 'EASYIA' },
         { name: 'robots', content: 'index, follow' },
@@ -48,7 +48,10 @@ export default defineNuxtConfig({
         { name: 'twitter:image', content: 'https://i.ibb.co/Dgfn13g9/easyia.png' },
         { name: 'twitter:image:alt', content: 'Logo da EASYIA' }
       ],
-      link: [{ rel: 'icon', type: 'image/svg+xml', href: '/favicon.svg' }]
+      link: [
+        { rel: 'icon', type: 'image/png', sizes: '192x192', href: '/favicon.png?v=2' },
+        { rel: 'apple-touch-icon', sizes: '180x180', href: '/apple-touch-icon.png?v=2' }
+      ]
     }
   }
 })

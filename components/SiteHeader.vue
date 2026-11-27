@@ -7,7 +7,8 @@ const links = [
   { label: 'Soluções', href: '#solucoes' },
   { label: 'Aplicações', href: '#aplicacoes' },
   { label: 'Sobre', href: '#sobre' },
-  { label: 'Processo', href: '#processo' }
+  { label: 'Processo', href: '#processo' },
+  { label: 'Perguntas', href: '#perguntas' }
 ]
 
 function onScroll() {

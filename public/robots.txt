@@ -1,0 +1,5 @@
+# Rastreamento liberado, incluindo Googlebot, Bingbot e OAI-SearchBot.
+User-agent: *
+Allow: /
+
+Sitemap: https://easyiasite.com/sitemap.xml

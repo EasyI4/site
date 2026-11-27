@@ -1,0 +1,24 @@
+# EasyIA
+
+> A EasyIA é uma empresa de Blumenau (SC), Brasil, que desenvolve sistemas sob medida com inteligência artificial, agentes de IA, automações e integrações para operações empresariais.
+
+Site oficial: https://easyiasite.com/
+
+## Serviços
+
+- Sistemas sob medida: plataformas, portais, CRMs e ERPs internos.
+- Atendimento com IA: triagem, respostas e encaminhamentos no WhatsApp, site e redes sociais.
+- Dashboards inteligentes: indicadores em tempo real e alertas.
+- Automação de rotinas: tarefas repetitivas e fluxos operacionais.
+- Integrações e dados: APIs, bancos de dados, CRM e ERP.
+- Análise preditiva: previsão de demanda com machine learning.
+
+## Como trabalha
+
+Diagnóstico, arquitetura, desenvolvimento, produção e evolução.
+
+## Contato
+
+- WhatsApp: https://wa.me/554788353116
+- LinkedIn: https://www.linkedin.com/company/easyia-log
+- Instagram: https://www.instagram.com/easyia_/
