@@ -23,7 +23,7 @@ export const faq = [
   {
     question: 'Como implementar inteligência artificial em uma indústria?',
     answer:
-      'Comece por um processo específico, com problema claro e dados disponíveis. Mapeie gargalos e sistemas envolvidos, defina como medir o ganho, desenhe as integrações, coloque uma primeira versão em operação e expanda a partir do que for medido.'
+      'Nas indústrias, a IA começa principalmente pelo PCP (Planejamento e Controle da Produção). Escolha um processo específico, com problema claro e dados disponíveis. Mapeie gargalos e sistemas envolvidos, defina como medir o ganho, desenhe as integrações, coloque uma primeira versão em operação e expanda a partir do que for medido.'
   },
   {
     question: 'Como integrar IA aos sistemas que a empresa já usa?',
