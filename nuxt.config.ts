@@ -14,7 +14,7 @@ export default defineNuxtConfig({
   app: {
     head: {
       htmlAttrs: { lang: 'pt-BR' },
-      title: 'EASYIA | Sistemas Agênticos Sob Medida',
+      title: 'EasyIA | Sistemas inteligentes que antecipam, priorizam e executam processos',
       meta: [
         { charset: 'utf-8' },
         { name: 'viewport', content: 'width=device-width, initial-scale=1' },
@@ -30,7 +30,7 @@ export default defineNuxtConfig({
         { property: 'og:type', content: 'website' },
         { property: 'og:locale', content: 'pt_BR' },
         { property: 'og:site_name', content: 'EASYIA' },
-        { property: 'og:title', content: 'EASYIA | Sistemas Agênticos Sob Medida' },
+        { property: 'og:title', content: 'EasyIA | Sistemas inteligentes que antecipam, priorizam e executam processos' },
         {
           property: 'og:description',
           content:
@@ -39,7 +39,7 @@ export default defineNuxtConfig({
         { property: 'og:image', content: 'https://i.ibb.co/Dgfn13g9/easyia.png' },
         { property: 'og:image:alt', content: 'Logo da EASYIA' },
         { name: 'twitter:card', content: 'summary_large_image' },
-        { name: 'twitter:title', content: 'EASYIA | Sistemas Agênticos Sob Medida' },
+        { name: 'twitter:title', content: 'EasyIA | Sistemas inteligentes que antecipam, priorizam e executam processos' },
         {
           name: 'twitter:description',
           content:
